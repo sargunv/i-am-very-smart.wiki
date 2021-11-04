@@ -1,5 +1,7 @@
 Using data packs, you can exclude recipes to auto-unlock, or override the default include-all behavior to auto-unlock only a set list of recipes. 
 
+NOTE: The mod ID changed from `iamverysmart` to `i-am-very-smart` in MC 1.17.1. If you had a config for this mod before, you'll need to update the mod ID. If you're following this guide for an older version, replace `i-am-very-smart` in the file paths below with `iamverysmart`.
+
 ## Exclusion
 
 To exclude recipes, create a file in your data pack at **YOUR_NAMESPACE/iamverysmart/exclude_recipes.json** in your data pack, and insert a JSON list of recipes you want to exclude. For example, to exclude the diamond pickaxe recipe, the file would look like this:
