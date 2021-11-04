@@ -8,4 +8,4 @@ This mod does three things:
 
 ## Configuration
 
-You can configure which recipes to auto-unlock with a data pack. This is especially useful for modders who don't want their recipes to be automatically unlocked. For details, see: [Configuration](./Configuration).
+You can configure which recipes to auto-unlock with a data pack. This is especially useful for modders who don't want their recipes to be automatically unlocked. For details, see: [Configuration](https://github.com/sargunv/i-am-very-smart/wiki/Configuration).
