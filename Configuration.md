@@ -35,7 +35,8 @@ Inclusion works similarly; just name your file **include_recipes.json** instead.
 *YOUR_NAMESPACE/i-am-very-smart/include_recipes.json*
 ```json
 [
-  "YOUR_MATCHER_HERE"
+  "minecraft:diamond_pickaxe",
+  "/.+_sword/"
 ]
 ```
 
